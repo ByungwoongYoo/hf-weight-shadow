@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hf-weight-shadow"
+version = "0.1.0"
+description = "Compare Safetensors file hashes across Hugging Face revisions before downloading weights."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Byungwoong Yoo"}]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/ByungwoongYoo/hf-weight-shadow"
+
+[project.scripts]
+hf-weight-shadow = "hf_weight_shadow:main"
+
+[tool.setuptools]
+py-modules = ["hf_weight_shadow"]
